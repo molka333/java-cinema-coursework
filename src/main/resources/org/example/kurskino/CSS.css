@@ -1,0 +1,176 @@
+.Hbox{
+    -fx-background-image: url("https://i.pinimg.com/originals/25/e7/75/25e775df35573c633b8946698095c9c1.jpg");
+    -fx-background-repeat: stretch;
+    -fx-background-size: 1920 1080;
+    -fx-background-position: center center;
+}
+.FilmsBox{
+    -fx-background-image: url("https://i.pinimg.com/originals/e7/03/1a/e7031acca9a34bc69a460796feb5194d.jpg");
+    -fx-background-repeat: stretch;
+    -fx-background-size: 1920;
+    -fx-background-position: center center;
+    -fx-padding: 0; /* Убираем внутренние отступы */
+    -fx-margin: 0;  /* Убираем внешние отступы */
+}
+.webPlay{
+    -fx-background-image: url("https://www.alfabank.by/upload/medialibrary/429/1.%20Дотка.jpg");
+    -fx-background-size: 1920 920;
+    -fx-background-repeat: stretch;
+    -fx-background-position: center center;
+}
+
+.Filmbox{
+     -fx-background-image: url("https://steamuserimages-a.akamaihd.net/ugc/958595222058124574/AF8914A9587B35B15B155A72914015BB1C97E59F/?imw=512&amp;imh=288&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=true");
+     -fx-background-size: 1920;
+     -fx-padding: 0; /* Убираем внутренние отступы */
+     -fx-margin: 0;  /* Убираем внешние отступы */
+}
+
+.black-background{
+    -fx-background-color: rgba(0, 0, 0, 0.35);
+    -fx-padding: 0; /* Убираем внутренние отступы */
+    -fx-margin: 0;  /* Убираем внешние отступы */
+}
+
+.black{
+    -fx-background-color: rgba(0, 0, 0, 0.35);
+    -fx-padding: 20;
+    -fx-margin: 0;  /* Убираем внешние отступы */
+}
+
+.button {
+    -fx-background-color: linear-gradient(to right, rgb(43,69,56) 0%, rgb(65,104,85) 50%, rgb(43,69,56) 100%);
+    -fx-border-color: rgb(67,132,103);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+}
+
+.buttonRed{
+    -fx-background-color: linear-gradient(to right, rgb(52,15,15) 0%, rgb(86,44,45) 50%, rgb(52,15,15) 100%);
+    -fx-border-color: rgb(72,36,32);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+}
+.button:disabled {
+    -fx-background-color: linear-gradient(to right, rgb(52,15,15) 0%, rgb(86,44,45) 50%, rgb(52,15,15) 100%);
+    -fx-border-color: rgb(72,36,32);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+    -fx-opacity: 1; /* Устанавливаем непрозрачность */
+}
+.buttonBlue{
+    -fx-background-color: linear-gradient(to right, rgb(34,45,68) 0%, rgb(56,65,113) 50%, rgb(34,45,68) 100%);
+    -fx-border-color: rgb(69,98,146);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+}
+
+.custom-toggle-button:disabled {
+    -fx-background-color: linear-gradient(to right, rgb(52,15,15) 0%, rgb(86,44,45) 50%, rgb(52,15,15) 100%);
+    -fx-border-color: rgb(72,36,32);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+    -fx-opacity: 1; /* Устанавливаем непрозрачность */
+}
+
+.custom-toggle-button {
+    -fx-background-color: linear-gradient(to right, rgb(43,69,56) 0%, rgb(65,104,85) 50%, rgb(43,69,56) 100%);
+    -fx-border-color: rgb(67,132,103);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+}
+
+.custom-toggle-button:selected {
+    -fx-background-color: linear-gradient(to right, rgb(34,45,68) 0%, rgb(56,65,113) 50%, rgb(34,45,68) 100%);
+    -fx-border-color: rgb(69,98,146);
+    -fx-border-width: 2px 0px 0px 2px;
+    -fx-border-style: solid;
+    -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 0);
+    -fx-text-fill: #ffffff;
+}
+
+.scroll-pane {
+    -fx-background: TRANSPARENT; /* Прозрачный фон для ScrollPane */
+    -fx-border-width: 0; /* Убираем бордер */
+    -fx-padding: 0; /* Убираем отступы */
+    -fx-margin: 0;  /* Убираем внешние отступы */
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: TRANSPARENT; /* Прозрачный фон */
+}
+
+.scroll-pane .scroll-bar:vertical .track  {
+    -fx-background-color:  TRANSPARENT; /* Цвет трека полосы прокрутки */
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: red; /* Делаем ползунок красным */
+    -fx-background-radius: 10; /* Добавляем скругление */
+}
+
+.scroll-pane .scroll-bar:vertical .scroll-bar-button {
+    -fx-pref-width: 0; /* Убираем ширину кнопок */
+    -fx-pref-height: 0; /* Убираем высоту кнопок */
+    -fx-background-color: transparent; /* Прозрачный фон для кнопок */
+}
+
+
+.logImage{
+    -fx-background-image: url(https://wallpapers.com/images/hd/android-dota-2-background-1080-x-1920-mks5mb9t6tmhf5l4.jpg);
+    -fx-background-size: 315 665;
+    -fx-background-repeat: stretch;
+    -fx-background-position: center center;
+    -fx-effect: dropshadow(gaussian, black, 40, 0.5, 0, 0);
+}
+
+Label{
+     -fx-text-fill: #ffffff;
+     }
+
+.backgroundTicket{
+    -fx-background-image: url(https://steamuserimages-a.akamaihd.net/ugc/2487756996097374385/CE450DF81B4C0D48FFC84B6342ED7186CA2599D3/?imw=512&amp;imh=256&amp;ima=fit&amp;impolicy=Letterbox&amp;imcolor=%23000000&amp;letterbox=true);
+    -fx-background-size: 100% 100%;
+    -fx-background-repeat: stretch;
+    -fx-background-position: center center;
+}
+
+.grid-pane {
+    -fx-border-color: black;        /* Цвет границы */
+    -fx-border-width: 1;           /* Ширина границы */
+    -fx-background-color: #ffffff; /* Цвет фона */
+    -fx-padding: 0px;             /* Отступы внутри ячейки */
+}
+
+.grid-item {
+    -fx-padding: 0; /* Убираем внутренние отступы */
+    -fx-margin: 0;  /* Убираем внешние отступы */
+    -fx-font-size: 14px;    /* Размер шрифта для меток */
+    -fx-border-color: black;        /* Цвет границы */
+    -fx-border-width: 1;           /* Ширина границы */
+    -fx-min-width: 100px;          /* Минимальная ширина ячейки */
+    -fx-min-height: 50px;          /* Минимальная высота ячейки */
+    -fx-text-fill: black;
+}
+
+.itemVoid {
+    -fx-padding: 0; /* Убираем внутренние отступы */
+    -fx-margin: 0;  /* Убираем внешние отступы */
+    -fx-font-size: 14px;    /* Размер шрифта для меток */
+    -fx-border-color: red;        /* Цвет границы */
+    -fx-border-width: 1;           /* Ширина границы */
+    -fx-min-width: 100px;          /* Минимальная ширина ячейки */
+    -fx-min-height: 50px;          /* Минимальная высота ячейки */
+}
